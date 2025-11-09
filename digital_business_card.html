@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shatha Almoshadag - Digital Business Card</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            max-width: 600px;
+            width: 100%;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+        
+        .name {
+            font-size: 28px;
+            font-weight: 700;
+            color: #000000;
+            margin-bottom: 5px;
+        }
+        
+        .title {
+            font-size: 16px;
+            color: #2c3e50;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+        
+        .contact-info {
+            margin-bottom: 30px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            padding: 12px;
+            margin-bottom: 10px;
+            background: #f7fafc;
+            border-radius: 10px;
+            font-size: 14px;
+            color: #000000;
+        }
+        
+        .contact-item svg {
+            margin-right: 12px;
+            flex-shrink: 0;
+        }
+        
+        .contact-item a {
+            color: #2c3e50;
+            text-decoration: none;
+            word-break: break-all;
+        }
+        
+        .contact-item a:hover {
+            color: #3498db;
+        }
+        
+        .qr-section {
+            margin-top: 30px;
+        }
+        
+        .qr-title {
+            font-size: 18px;
+            font-weight: 600;
+            color: #000000;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        .qr-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        
+        .qr-box {
+            background: #f7fafc;
+            border-radius: 15px;
+            padding: 15px;
+            text-align: center;
+        }
+        
+        .qr-box img {
+            width: 100%;
+            max-width: 150px;
+            height: auto;
+            border-radius: 10px;
+        }
+        
+        .qr-label {
+            margin-top: 12px;
+            font-size: 13px;
+            font-weight: 600;
+            color: #000000;
+        }
+        
+        @media (max-width: 600px) {
+            .qr-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .qr-box img {
+                max-width: 200px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="header">
+            <div class="name">Eng. Shatha Almoshadag</div>
+            <div class="title">Computer Engineer</div>
+        </div>
+        
+        <div class="contact-info">
+            <div class="contact-item">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2c3e50" stroke-width="2">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+                <a href="mailto:shathaalmoshadag@gmail.com">shathaalmoshadag@gmail.com</a>
+            </div>
+            
+            <div class="contact-item">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2c3e50" stroke-width="2">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+                <a href="tel:+966535774208">+966 535 774 208</a>
+            </div>
+            
+            <div class="contact-item">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="#2c3e50">
+                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                </svg>
+                <a href="https://www.linkedin.com/in/shatha-almoshadag-b17a72254/" target="_blank">LinkedIn Profile</a>
+            </div>
+        </div>
+        
+        <div class="qr-section">
+            <div class="qr-title">Scan to Connect</div>
+            
+            <div class="qr-container">
+                <div class="qr-box">
+                    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAXIAAAFyAQAAAADAX2ykAAAC10lEQVR4nO2cQW7cMAxFHysBWWqAHCBHsa+WI/UG9lFygAL2MoAMdkHKnhRN0iAzg1FBLwKP/RYEiG+KX1RE+co1//gSDsEHH/xV+VX8GtkEABnZpP2B9j7fJp7gL8wnVVVVWDPAJu0O7G5QVdXlVvEEf2nexUlSGdeMTkWVWTJQKibx8YbxBH8pPv/xW1lTBbYM5VdmllRvGU/wV+RLRcbyKsynpDqRVKdS3+evHU/w3+ZRXVr9HbQCpdVaq7r2QtW46d7iD/5zfrPlMawPyvCSkZFkyy0Z1wyziIicbhVP8JfjM5Td4lgBSkWhovOTf5rPLZB7iz/4T/nWC8kI6NTaYYYFYO+EQ7898qhqxddS9iQpFG2ifVuOo/52xuPJW5KaYC2N5nlU/NniOY/89sa7fm1xbE+SAt4fub8Bod8++ZbaUi2DllCTc+uKXLqh3w75Xb9g+h1U7UutU6m4v2HlOPrf/vjz+gtHEfZv9vEz6m/XfKmoLpuYVudTUqz/LRV9PiUzPu43/uDfubw/Kl56XbVacWtywbun8Cd75D2Nx91wpHvviQf1NVfktzf+rD86Uy1wpuljTR357Y1v+T2a4OL+hje8ZTc5ov/tkN+XyYcrmdosTrvTCZdz5LdHfhPP4JpNyTLay02Yn5oTbdsN9xh/8B9cf9vfh33B7Kvr6H875WkOZN2dDt6MbiwNjPrbI5+BTRh+ZoRSM5Aqs6QqkKrOJwd1Pi03iCf4y/L7/IZyzD8rbdIdSBXWxyqQ6/3FH/yn/HF+oaiaFwmgqq/7cQbwTvgO4w/+g8s/yACWzGF5hGF5rPhOMCirnWkI/XbKt/ML7cDRWFqTNCw+emXjHHcaf/D/zpdqQ3bMkhF58umsOF/2X/D6LD7/rFN5FdWXB/2Iv3Y8wX+Pf+tv7McE9/mrQXf/KvrfDnlaQjFr42yT0HeS9j2H8K865CX+P0PwwXfL/waEjktsFpjLqgAAAABJRU5ErkJggg==" alt="LinkedIn QR Code">
+                    <div class="qr-label">LinkedIn Profile</div>
+                </div>
+                
+                <div class="qr-box">
+                    <img src="data:image/png;base64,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" alt="Contact QR Code">
+                    <div class="qr-label">Save Contact</div>
+                </div>
+                
+                <div class="qr-box">
+                    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAZoAAAGaAQAAAAAefbjOAAADkUlEQVR4nO2cTY6jSBBGX0wi1RKkPkAdBW7QRyr5SHUDOIoP0FKytAT6ZpGZJNOzqnKLtnF4YeGCJ2VIWfHzRSQmvvyZ/vk6Aw455NCTQrPlz8BqNqS/56v0ZR2Uh5qjl+fQ8VCQJAnmBiYzs2F+k8bZDGYz+msDvSQpHr88hw6FkGIQEEQfQWPZIBrbBWi1u0sfgzQ+uE0O/TkoyD7iasCaPIN0NdP4IMtz6GioXdClg5wuEMTUFffw95fn0HGQpAWSZ5CkkSAbAHotpCtaKXuLp7DJoe9Da6oiYH6TDXODfcR824a5yZeTmZl1xy/PoUOhBtpNpJpX0/R+s/wzZZYLTF1gr2Q9uE0O3QkVL2ADAPObgNU0zg1MHUB7y2qF+4jTQw2wmqYhLJq6sFgffwCExZKPYG00/QRNtkEPbpND90AkcaqPQanWUASNFKGiTykn5CCC6xEvAK2WNsMI5HJTSrWGLl1QkanANcuXgaautjRyIyM5hf7akDIK2FKN57DJoW9HjSxW5zARQ9IjNLYqX4DG5EY8apwcamD+Iaafa0P/CYKbCcD6q0Ef1wbaX42lLPTg5Tl0OJRrjf76JrbNAG1E07tg6qIMgixtizYeujyHDodSSaGRXGvk+KEcIdIzW9sTrzVOD+UdoV32sJSmdy03S0aRmxsPbpND90A5atAuWK/SA2eGKmYCawMY9J/N8vA2OXQPVKJGjRVlRCZLV0W/2vuSB7fJoXuh1ewjrmmWDlhN0tbums2Y3m9l7LJdDl+eQ4dC21TdJltH2M3SUV1GDJ5HvACUFKoSIRZKPgk5YCjL27XX4Tvi1NA2PhXygFS/FZ613KxuZHQfcXZoHyu2+fuabaZHfq9DH9wmh+6Bcjuzj1v8iLn3mW7vokabo4vviFNDDRAWQFhOJW/GZED/2UESsNMjkK8e3CaH7oF2J3j+k15u53aqtyjOw33EK0B9zPMRulgVJRbyKb9Imbic/dznyaGcGqge6mQblaIUF1Wu9DziFaB6NrzMxJQZKin5CKiT2u4jTg5R//fLlO1+kOo3zdKrz/NDqb1ZqwlNQz7GkxPK2SAN5xIw8N7ni0E2FKeQg0hpilZl4ulscuj7UJBG8tsCpKuZfVwbbICyGf7q8hw6APp/HtHukwmqKJFkTe90vQJUz4Y320zlarp021OzmS7v23sDnsAmh74LlQTyKx9/e6FDDr0O9C/jD7BO1UEBLwAAAABJRU5ErkJggg==" alt="CV QR Code">
+                    <div class="qr-label">View Resume</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
